@@ -17,3 +17,9 @@ __screenshots__/
 # CDK
 infra/cdk.out/
 infra/cdk.context.json
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
